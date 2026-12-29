@@ -1,0 +1,29 @@
+{
+  "pages": [
+    "pages/webview/webview",
+    "pages/phone/phone"
+  ],
+  "navigateToMiniProgramAppIdList": [
+    "wxe79d5da9faad5f53"
+  ],
+  "subpackages": [
+    {
+      "root": "pagesFace",
+      "name": "pagesFace",
+      "pages": [
+        "pages/index/index",
+        "pages/webview/webview",
+        "pages/middle/middle",
+        "pages/avsMiddlePage/avsMiddlePage"
+      ]
+    }
+  ],
+  "window": {
+    "navigationBarBackgroundColor": "#ffffff",
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "法智汇",
+    "backgroundColor": "#ffffff"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}
